@@ -1,0 +1,402 @@
+/* =========================
+   MOBILE VIEW
+========================= */
+/* 1 wala part */
+@media (min-width: 320px) and (max-width: 576px){
+    .bg{
+        height: 100vh;
+    }
+    .size{
+        padding-left: 0px;
+        font-size: 28px;
+        margin-right: 0;
+        order: 1;
+    }
+    .menu-btn{
+        order: 2;
+        display: block;
+        color: white;
+        font-size: 28px;
+        cursor: pointer;
+        margin-left: auto;
+        padding-right: 20px;
+    }
+    #menu-toggle{
+        display: none;
+    }
+    #menu-toggle:checked ~ .nav-menu{
+        display: flex;
+    }
+    .navkeupartop{
+        padding-top: 65px;
+    }
+    .navbaar ul.nav-menu{
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: rgba(0,0,0,0.95);
+        flex-direction: column;
+        text-align: center;
+        gap: 0;
+    }
+    .navbaar ul.nav-menu li{
+        padding: 15px 0;
+        display: block;
+    }
+    #menu-toggle:checked ~ ul.nav-menu{
+        display: flex;
+    }
+    .dropdown{
+        display: none;
+    }
+    .navbaar-content{
+        font-size: 36px;
+    }
+    .rk{
+        font-size: 19px !important;
+    }
+    .play-btn{
+        float: none !important;
+        margin: 40px auto 0;
+        width: 80px;
+        height: 80px;
+    }
+    .play-btn i{
+        font-size: 26px;
+    }
+    .btn-center{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+/* 2 wala part */
+    .Aboutus{
+        display: flex;
+        flex-direction: column;
+    }
+    .about-img{
+        order: 1;
+    }
+    .about-text{
+        order: 2;
+    }
+    .about-list li{
+        line-height: 1.7 !important;
+        margin-bottom: 8px !important;
+    }
+
+/* 3 wala part */
+
+    .hrlkn{
+        font-size: 35px;
+    }
+    .why-us-3{
+        display: flex;
+        flex-direction: column;
+    }
+    .why-us-3-d{
+        width: 100%;
+    }
+
+/* 4 wala part */
+
+    .mtmv{
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+    }
+    .menutop{
+        padding-left: 0;
+    }
+    .mtc{
+        grid-column: 2 / 3;
+        text-align: center;
+    }
+    .menulist{
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        gap: 40px;
+    }
+    .dotted-line{
+        width: 40px;
+        margin: 0;
+    }
+
+/* 5 wala part */
+    .mm{
+        display: flex;
+        flex-direction: column;
+    }
+    .ll{
+        width: 100%;
+    }
+    .mt{
+        padding-bottom: 200px;
+    }
+    .ssws{
+        height: 550px;
+        overflow-y: hidden;
+    }
+    .imgg2{
+        float: none;
+    }
+
+/* 6 wala part */
+    .party-div{
+        display: flex;
+        flex-direction: column!important;
+        gap: 20px;
+    }
+    .imgg3{
+        width: 100%;
+    }
+    .imgdiv{
+        float: none!important;
+        width: 100%;
+        max-width: 100%;
+    }
+
+/* 7 wala part */
+    .batinput{
+        width: 100%!important;
+        padding-left: 20px;
+        margin-left: 0px!important;
+        margin-bottom: 25px!important;
+    }
+    .batinputmessage{
+        width: 100%;
+        margin-left: 0px;
+    }
+
+/* 8 wala part */
+    .review{
+        display: flex;
+        flex-direction: column;
+        padding-left: 0px;
+    }
+    .review-div{
+        width: 100%;
+    }
+
+/* 9 wala part */
+    .do-div{
+        display: flex;
+        flex-direction: column;
+        gap: 35px;
+    }
+    .sdi{
+        display: flex;
+        flex-direction: column;
+    }
+    .your-name{
+        width: 100%;
+    }
+
+/* 10 wala part */
+    .info-char-div{
+        display: flex;
+        flex-direction: column;
+    }
+    .info-first-div,
+    .info-second-div,
+    .info-third-div,
+    .info-fourth-div{
+        width: 100%;
+    }
+    .info-ul{
+        padding-left: 0;
+        margin-left: 0;
+    }
+    
+}
+
+/* =========================
+   TAB + DESKTOP
+========================= */
+@media (min-width: 578px) and (max-width: 1024px){
+    .size{
+        padding-left: 37px;
+        font-size: 43px;
+        margin-right: 0;
+        order: 1;
+    }
+    .menu-btn{
+        order: 2;
+        display: block;
+        color: white;
+        font-size: 40px;
+        cursor: pointer;
+        margin-left: auto;
+        padding-right: 60px;
+    }
+    #menu-toggle{
+        display: none;
+    }
+    #menu-toggle:checked ~ .nav-menu{
+        display: flex;
+    }
+    .navbaar ul.nav-menu{
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: rgba(0,0,0,0.95);
+        flex-direction: column;
+        text-align: center;
+        gap: 0;
+    }
+    .navbaar ul.nav-menu li{
+        padding: 15px 0;
+        display: block;
+    }
+    #menu-toggle:checked ~ ul.nav-menu{
+        display: flex;
+    }
+    .navbaar-content{
+        padding-top: 380px;
+        font-size: 40px;
+        text-align: center;
+    }
+    .play-btn{
+        float: none !important;
+        margin: 40px auto 0;
+        width: 80px;
+        height: 80px;
+    }
+    .rk{
+        text-align: center;
+    }
+    .btn-center{
+        text-align: center;
+    }
+
+/* 2 wala part */
+    .Aboutus{
+        display: flex;
+        flex-direction: column;
+    }
+    .about-img{
+        order: 1;
+    }
+    .about-text{
+        order: 2;
+    }
+    .about-list li{
+        line-height: 1.7 !important;
+        margin-bottom: 8px !important;
+    }
+
+/* 3 wala part */
+    .why-us-3{
+        display: flex;
+        flex-direction: column;
+    }
+    .why-us-3-d{
+        width: auto;
+        padding: 40px 10px 30px 20px;
+    }
+
+/* 4 wala part */
+    .menulist{
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+        gap: 20px;
+        padding-top: 50px;
+        padding-bottom: 50px;
+    }
+
+/* 5 wala part */
+    .mm{
+        display: flex;
+        flex-direction: column;
+    }
+    .ll{
+        width: 100%;
+    }
+    .ssws{
+        height: 900px;
+        overflow-y: hidden;
+    }
+    .imgg2{
+        float: none;
+        height: 650px;
+        width: 650px;
+    }
+/* 6 wala part */
+    .party-div{
+        display: flex;
+        flex-direction: column!important;
+        gap: 20px;
+    }
+    .imgg3{
+        width: 100%;
+        max-width: 700px;
+        height: 100%;
+    }
+    .imgdiv{
+        float: none!important;
+        width: 100%;
+        max-width: 100%;
+    }
+
+/* 7 wala part */
+    .bat-div{
+        display: grid;
+        grid-template-columns: repeat(2 ,1fr);
+    }
+    .batinputmessage{
+        width: 99%;
+    }
+
+/* 8 wala part */
+    .review{
+        display: flex;
+        flex-direction: column;
+        padding-left: 0px;
+    }
+    .review-div{
+        width: 100%;
+    }
+
+/* 9 wala part */
+    .do-div{
+        display: flex;
+        flex-direction: column;
+        gap: 35px;
+    }
+    .sdi{
+        display: flex;
+        flex-direction: row;
+    }
+    .your-name{
+        width: 332px;
+    }
+
+/* 10 wala part */
+    .info-char-div{
+        display: flex;
+        flex-wrap: wrap;
+    }
+    .info-first-div{
+        margin-right: 0;
+        width: 33.33%;
+    }
+    .info-second-div,
+    .info-third-div{
+        width: 30%;
+    }
+    .info-fourth-div{
+        width: 100%;
+        margin-top: 20px;
+    }
+    .info-ul{
+        padding-left: 0;
+        margin-left: 0;
+    }
+
+    
+}

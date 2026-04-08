@@ -1,0 +1,738 @@
+/* 1 navbar wala part */
+    .bg {
+        min-height: 100svh;
+        background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url("images/1.jpg");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        position: relative;
+    }
+    .size{
+        font-size: 35px;
+        font-family: 'Playfair Display', serif;
+        color: white;
+        padding: 10px 10px 10px 94px;
+        margin-right: 30px;
+    }
+    .navkeupartop{
+        padding-top: 90px;
+    }
+    .navkeupar{
+        color: #cadcda;
+        padding-top: 65px;
+    }
+    .navkeupar:hover{
+        cursor: pointer;
+        color: #cda45e;
+    }
+    .navbaar {
+        background-color: rgba(0,0,0,0.7);
+        width: 100%;
+        position: fixed;
+        top: 5px;
+        z-index: 9999;
+        display: flex;
+        align-items: center;
+        padding: 0 20px;
+        transition: all 0.5s ease;
+    }
+    .navbaar ul{
+        list-style-type: none;
+        margin: 0;
+        padding: 0;
+    
+        display: flex;
+        align-items: center;
+        gap: 15px;
+    }
+    .navbaar ul li{
+        display: inline;
+        color: white;
+        padding: 30px 20px 30px 20px;
+        text-decoration: none;
+        cursor: pointer;
+    }
+    .navbaar ul li a{
+        text-decoration: none;
+        color: inherit;
+    }
+    .navbaar ul li:hover{
+        color: #cda45e;
+    }
+    .but1{
+        color: white;
+        padding: 10px 25px 10px 25px;
+        border: 1px solid #cda45e;
+        border-radius: 30px;
+        width: auto;
+    }
+    .but1:hover{
+        cursor: pointer;
+        background-color: #cda45e;
+        color: white;
+        transition-duration: 0.5s;
+    }
+    .navbaar-content{
+        color: #fff;
+        font-family: "Playfair Display", serif;
+        font-size: 55px;
+        font-weight: 600;
+        padding: 150px 0px 0px 0px;
+    }
+    .dropdown-menu{
+        background-color: #0c0b09;
+    }
+    .dropdown-menu a{
+        color: white;
+        transition: all 0.3s ease;
+    }
+    .dropdown:hover .dropdown-menu {
+        display: block;
+        background-color: #1a1a1a;
+        margin-top: 0;
+    }
+    .play-btn{
+        width: 100px;
+        height: 100px;
+        margin-right: 100px;
+        background: #cda45e;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        animation: pulse 1.5s infinite;
+        margin-top: -120px;
+    }
+    .play-btn i{
+        color: white;
+        font-size: 54px;
+        transition: all 0.3s ease;
+    }
+    .play-btn i:hover{
+        animation: spin alternate 3s infinite;
+    }
+    @keyframes spin{
+        0%{
+            transform: rotate(720deg);
+            width: 50px;
+        }
+        50%{
+            width: 100px;
+        }
+        100%{
+            width: 100px;
+        }
+    }
+    @keyframes pulse{
+        0%{
+            box-shadow: 0 0 0 0 rgba(205,164,94,0.7);
+        }
+        70%{
+            box-shadow: 0 0 0 40px rgba(205,164,94,0);
+        }
+        100%{
+            box-shadow: 0 0 0 0 rgba(205,164,94,0);
+        }
+    }
+
+
+/* 2 About us wala part */
+    .bg2{
+        background-color: #110f0c;
+        padding-top: 90px;
+    }
+    .Aboutus{
+        display: flex;
+        padding-bottom: 40px;
+        gap: 30px;
+    }
+    .auh{
+        font-family: "Playfair Display", serif;
+        font-size: 33px;
+        font-weight: 600;
+    }
+    .about-list{
+        padding: 0;
+    }
+    .about-list li{
+        position: relative;
+        padding-left: 28px;
+        line-height: 1.9;
+        color: #b7b7ac;
+        list-style-type: none;
+    }
+    .about-list li i{
+        position: absolute;
+        left: 0;
+        top: 6px;
+        color: orange;
+    }
+    .imgg1{
+        float: right !important;
+        transition: all 0.3s ease;
+    }
+    .imgg1:hover{
+        transform: scale(1.04);
+    }
+
+
+/* 3 Why choose wala part */
+    .bg3{
+        background-color: #0c0b09;
+    }
+    .hrlkp{
+        padding-top: 50px;
+        display: inline-block;
+        align-items: center;
+        color: #83837a;
+        font-family: "Playfair Display", serif;
+        position: relative;
+    }
+    .hrl::after{
+        content: "";
+        position: absolute;
+        top: 84%;
+        left: 100%;
+        width: 120px;
+        height: 1px;
+        background: #c9a45c;
+        margin-left: 15px;
+    }
+    .hrlkn{
+        color: #cda45e;
+        font-size: 40px;
+        font-family: "Playfair Display", serif;
+        font-weight: 600;
+    }
+    .why-us-3{
+        padding-top: 50px;
+        display: flex;
+        gap: 30px;
+        padding-bottom: 50px;
+    }
+    .why-us-3-d{
+        width: 350px;
+        background-color: #151412;
+        padding: 40px 40px 30px 20px;
+        transition: all 0.3s ease;
+        cursor: pointer;
+        position: relative;
+    }
+    .why-us-3-d:hover{
+        background-color: #cda45e;
+        color: black;
+        transform: translateY(-15px);
+    }
+    .why-us-3-d:hover .main-btn{
+        opacity: 1;
+        transform: translateY(0);
+    }
+    .why-us-3-d:hover * {
+        color: #000;
+    }
+    .why-us-3-1{
+        color: #cda45e;
+        font-size: 30px;
+        font-weight: 600;
+    }
+    .why-us-3-2{
+        color: #fff;
+        font-size: 27px;
+        font-family: "Playfair Display", serif;
+    }
+    .why-us-3-3{
+        color: #5e5e60;
+    }
+    .main-btn{
+        position: absolute;
+        bottom: 8px;
+        left: 20px;
+        background: #fac031;
+        padding: 7px 25px;
+        opacity: 0;
+        transform: translateY(30px);
+        transition: 0.3s;
+    }
+
+
+/* 4 menu wala part */
+    .bg4{
+        background-color: #191815;
+    }
+    .menutop{
+        color: white;
+        font-family: "Playfair Display", serif;
+        padding-left: 20px;
+        transition: all 0.3s ease-in-out;
+        font-size: 18px;
+    }
+    .menutop:hover{
+        color: #cda45e;
+        cursor: pointer;
+    }
+    .menutop.active{
+        color: #cda45e;
+    }
+    .menulist{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px;
+        padding-top: 50px;
+        padding-bottom: 50px;
+    }
+    .menuitemname{
+        color: white;
+        margin-left: 15px;
+        background-color: #0c0b09;
+        font-weight: 600;
+        white-space: nowrap;
+    }
+    .menuitemname:hover{
+        color: #c9a45c;
+        cursor: pointer;
+    }
+    .menu-content{
+        width: 100%;
+    }
+    .menu-title{
+        display: flex;
+        align-items: center;
+    }
+    .dotted-line{
+        display: inline-block;
+        width: 100%;
+        border-bottom: 1px dotted #fff;
+        margin: 0 10px;
+    }
+
+
+/* 5 specialty wala part */
+    .bg5{
+        background-color: #0c0b09;
+    }
+    .mm{
+        display: flex;
+        flex: row;
+        gap: 25px;
+        margin-top: 55px;
+        padding-bottom: 50px;
+    }
+    .ll{
+        width: 550px;
+    }
+    .ssws{
+        height: 250px;
+        overflow-y: hidden;
+        position: relative;
+    }
+    .mt{
+        width: 100%;
+        padding-bottom: 50px;
+        clear: both;
+    }
+    .list-group-item {
+        border-right: 4px solid orange !important;
+        border-left: 4px solid #0c0b09;
+    }
+    .llc{
+        color: #fff;
+        background-color: #0c0b09;
+        border: none;
+        font-weight: 600;
+        padding: 10px;
+    }
+    .llc:hover{
+        color: #0c0b09;
+        background-color: #c9a45c;
+    }
+    .imgg2{
+        height: 250px;
+        width: 250px;
+        float: right;
+    }
+
+
+/* 6 wala part */
+    .bg6{
+        min-height: 100svh;
+        background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url("images/2.png");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        position: relative;
+    }
+    .party-div{
+        display: flex !important;
+        flex-direction: row!important;
+        gap: 30px;
+        align-items: center;
+    }
+    .imgdiv{
+        width: 0 0 45%;
+        max-width: 500px;
+    }
+    .party-content{
+        width: 0 0 55%;
+    }
+    .imgg3{
+        width: 500px;
+        height: auto;
+        display: block;
+        object-fit: contain;
+    }
+    .party-para-heading{
+        color: #fff;
+        font-family: "Playfair Display", serif;
+        font-size: 35px;
+        font-weight: 600;
+    }
+    .party-para-price{
+        color: #fff;
+        font-size: 20px;
+        font-family: "Playfair Display", serif;
+        font-size: 30px;
+        font-weight: 600;
+    }
+    .party-para-para{
+        color: #fff;
+        font-size: 16px;
+    }
+    .party-three-line{
+        color: #fff;
+        list-style-type: none;
+        padding: 0;
+    }
+    .party-three-line li{
+        position: relative;
+        padding-left: 28px;
+        padding-top: 20px;
+    }
+    .party-three-line li i{
+        position: absolute;
+        left: 0;
+        top: 23px;
+        color: #c9a45c;
+    }
+    #party-carousel .carousel-indicators{
+        padding-bottom: 40px;
+    }
+    #party-carousel .carousel-indicators button{
+        width: 12px;
+        height: 12px;
+        border-radius: 50%;
+        background-color: #999;
+        background-image: none;
+        border: none;
+    }
+    #party-carousel{
+        padding-bottom: 100px;
+    }
+
+
+/* 7 wala part */
+    .bg7{
+        background-color: #0c0b09;
+    }
+    .bat-div{
+        padding: 10px;
+    }
+    .batinput{
+        background: transparent;
+        border: 1px solid #373f3d;
+        width: 325px;
+        height: 40px;
+        padding-left: 20px;
+        margin-left: 20px;
+        margin-bottom: 10px;
+        color: white;
+    }
+    .batdivmessage{
+        padding: 10px;
+    }
+    .batinputmessage{
+        background: transparent;
+        border: 1px solid #373f3d;
+        width: 93.5%;
+        height: 120px;
+        padding-left: 20px;
+        margin-left: 20px;
+        color: white;
+    }
+    .batinput:focus{
+        outline: none;
+        border: 1px solid #c9a45c;
+        color: #fff;
+    }
+    .batinputmessage:focus{
+        outline: none;
+        border: 1px solid #c9a45c;
+        color: #fff;
+    }
+    .btn1{
+        height: 60px;
+        width: 200px;
+        border-radius: 50px;
+        background: transparent;
+        border: 2px solid #c9a45c;
+        color: #fff;
+    }
+    .btn1:hover{
+        background-color: #c9a45c;
+    }
+    .batdiv{
+        padding-bottom: 75px;
+    }
+
+
+/* 8 wala part */
+    .review{
+        padding-bottom: 70px;
+    }
+    .review-div{
+        width: 70%;
+        margin: auto;
+        color: white;
+        background-color: #11100e;
+        padding: 10px;
+        text-align: center;
+    }
+    .review-p{
+        font-size: 18px;
+        font-family: Georgia, 'Times New Roman', Times, serif;
+    }
+    .review-name{
+        font-family: "Playfair Display", serif;
+    }
+    .review-passion{
+        font-family: "Playfair Display", serif;
+    }
+    .imgg4{
+        background-color: #fff;
+        padding: 10px;
+        height: 80px;
+        width: 80px;
+        margin-bottom: 10px;
+    }
+    #review-carousel .carousel-indicators button{
+        width: 12px;
+        height: 12px;
+        border-radius: 50%;
+        background-color: #999;
+        background-image: none;
+        border: none;
+        margin-bottom: 60px;
+    }
+    #review-carousel{
+        padding-bottom: 100px;
+    }
+
+
+/* 9 wala part */
+    .bg8{
+        background-color: #191815;
+    }
+    .contact{
+        padding-top: 50px;
+    }
+    .do-div{
+        display: flex;
+        flex-direction: row;
+        gap: 70px;
+    }
+    .pehla-div{
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+    }
+    .fdl{
+        display: flex;
+        flex-direction: column;
+        color: white;
+    }
+    .contact-icon{
+        display: flex;
+        flex-direction: row;
+        gap: 20px;
+    }
+    .contact-icon i{
+        font-size: 30px;
+        border-radius: 10px;
+        width: 50px;
+        height: 50px;
+        text-align: center;
+        padding: 10px;
+        background-color: orange;
+    }
+    .contact-icon-heading{
+        font-family: "Playfair Display", serif;
+        font-weight: 600;
+        font-size: 20px;
+    }
+    .dusra-div{
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+    }
+    .sdi{
+        display: flex;
+        gap: 30px;
+    }
+    .your-name{
+        background: transparent;
+        border: 1px solid #373f3d;
+        width: 329px;
+        height: 40px;
+        padding-left: 20px;
+        margin-bottom: 10px;
+        color: white;
+    }
+    .your-name:focus{
+        outline: none;
+        border: 1px solid #c9a45c;
+        color: #fff;
+    }
+    .message{
+        background: transparent;
+        border: 1px solid #373f3d;
+        width: 100%;
+        height: 120px;
+        padding-left: 20px;
+        color: white;
+    }
+    .message:focus{
+        outline: none;
+        border: 1px solid #c9a45c;
+        color: #fff;
+    }
+    .subject{
+        background: transparent;
+        border: 1px solid #373f3d;
+        width: 100%;
+        height: 40px;
+        padding-left: 20px;
+        margin-bottom: 10px;
+        color: white;
+    }
+    .subject:focus{
+        outline: none;
+        border: 1px solid #c9a45c;
+        color: #fff;
+    }
+    .btn2{
+        height: 50px;
+        width: 200px;
+        border-radius: 50px;
+        background: transparent;
+        border: 2px solid #c9a45c;
+        color: #fff;
+    }
+    .btn2:hover{
+        background-color: #c9a45c;
+    }
+
+
+/* 10 wala part */
+    .bg9{
+        background-color: #0c0b09;
+    }
+    .info-char-div{
+        display: flex;
+        gap: 20px;
+        padding-top: 45px;
+        padding-bottom: 50px;
+    }
+    .info-first-div{
+        width: 50%;
+        margin-right: 48px;
+    }
+    .info-second-div{
+        width: 50%;
+    }
+    .info-third-div{
+        width: 50%;
+    }
+    .info-fourth-div{
+        width: 100%;
+    }.info-heading{
+        color: white;
+        font-family: "Playfair Display", serif;
+        font-weight: 600;
+    }
+    .info-para{
+        color: #859195;
+    }
+    .info-icon{
+        font-size: 20px;
+        color: #838382;
+        padding: 10px;
+        border: 1px solid #3b3a38;
+        border-radius: 50%;
+        margin: 3px;
+    }
+    .info-icon:hover{
+        color: #c9a45c;
+        border: 1px solid #c9a45c;
+        transition-duration: 1s;
+        cursor: pointer;
+    }
+    .info-ul{
+        list-style-type: none;
+    }
+    .info-ul li a{
+        text-decoration: none;
+        color: #859195;
+        line-height: 2.1;
+        transition-duration: 1s;
+    }
+    .info-ul li a:hover{
+        color: #c9a45c;
+    }
+    .subscribe-input{
+        background: transparent;
+        border: 1px solid #373f3d;
+        width: 70%;
+        height: 40px;
+        color: white;
+        float: left;
+    }
+    .subscribe-button{
+        font-size: 16px;
+        padding: 8px;
+        border: none;
+        float: left;
+        background-color: #c9a45c;
+        font-family: inherit;
+    }
+    .subscribe-button:hover{
+        background-color: #8a6a2b;
+    }
+    #info-madeby{
+        font-size: 14px;
+        text-align: center;
+        padding-top: 20px;
+        border-top: 1px solid;
+        padding-bottom: 50px;
+    }
+    #info-madeby-para{
+        color: #aca19a;
+        word-spacing: 2px;
+    }
+
+
+
+
+    ::-webkit-scrollbar{
+        width: 13px;
+        scroll-behavior: smooth;
+    }
+    
+    ::-webkit-scrollbar-track{
+        border-radius: 15px;
+        box-shadow: inset 0 0 5px rgba(0,0,0,0.5);
+    }
+    
+    ::-webkit-scrollbar-thumb{
+        background: #fac031;
+        border-radius: 15px;
+    }

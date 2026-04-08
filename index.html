@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resturant King</title>
+
+    <!-- Font Awesome Icon Link -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- Favicon Link -->
+    <link rel="icon" href="images/36.png" type="image/png">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- CSS Link -->
+    <link rel="stylesheet" href="Style.css">
+
+    <!-- CSS Link Media Query For Mobile -->
+    <link rel="stylesheet" href="MediaQuery.css">
+
+</head>
+    <body>
+    
+<!-- 1 part navbar -->
+        <div class="bg" id="home">
+                <div class="navbaar" id="scrollspy">
+                <input type="checkbox" id="menu-toggle" class="d-none">
+                <label for="menu-toggle" class="menu-btn">
+                    <i class="fa-solid fa-bars"></i>
+                </label>
+                <span class="size"><img src="../5. Fifth_Project/images/WK-design.png" height="100px" width="150px"></span>
+                    <ul class="nav-menu" data-bs-spy="scroll" data-bs-target="#scrollspy" data-offset="0">
+                        <li><label for="menu-toggle" class="nav-item"><a href="#home" onclick="document.getElementById('menu-toggle').checked=false">Home</a></label></li>
+                        <li><label for="menu-toggle" class="nav-item"><a href="#aboutus" onclick="document.getElementById('menu-toggle').checked=false">About</a></label></li>
+                        <li><label for="menu-toggle" class="nav-item"><a href="#menu" onclick="document.getElementById('menu-toggle').checked=false">Menu</a></label></li>
+                        <li><label for="menu-toggle" class="nav-item"><a href="#specials" onclick="document.getElementById('menu-toggle').checked=false">Specials</a></label></li>
+                        <li><label for="menu-toggle" class="nav-item"><a href="#events" onclick="document.getElementById('menu-toggle').checked=false">Events</a></label></li>
+                        <div class="dropdown text-center">
+                            <li class="dropdown-toggle nav-item" for="menu-toggle" type="button">Dropdown</li>
+                            <div class="dropdown-menu">
+                                <a class="dropdown-item" href="#">Html</a>
+                                <a class="dropdown-item" href="#">CSS</a>
+                                <a class="dropdown-item" href="#">Bootstrap 5</a>
+                            </div>
+                        </div>
+                        <li><label for="menu-toggle" class="nav-item"><a href="#contact" onclick="document.getElementById('menu-toggle').checked=false">Contacts</a></label></li>
+                        <li><label for="menu-toggle" class="nav-item"><a href="#info" onclick="document.getElementById('menu-toggle').checked=false">Information</a></label></li>
+                        <li><a class="but1 nav-item" href="#book-a-table" onclick="document.getElementById('menu-toggle').checked=false" for="menu-toggle">Book a table</a></li>
+                    </ul>
+            </div>
+            <div class="container">
+                <div class="navkeupartop">
+                    <span class="navkeupar"><i class="fa-solid fa-envelope text-warning">&nbsp;</i>contact@example.com</span>&nbsp;
+                    <span class="navkeupar"><i class="fa-solid fa-phone text-warning">&nbsp;</i>+91 9833606165</span>
+                </div>
+            </div>
+            <div class="container">
+                <div class="navbaar-content">
+                    Welcome to Our
+                    <span class="text-warning">Resturant King</span>
+                </div>
+                <div style="font-family: 'Poppins', sans-serif;color: #cadcda; font-size: 23px;" class="rk">
+                    Delivering great food for more than 18 years!
+                </div>
+                <br><br>
+                <div class="btn-center">
+                    <div class="but1 d-inline">Our Menu</div>
+                    &nbsp;
+                    <div class="but1 d-inline">Book a Table</div>
+                </div>
+                <div class="float-end play-btn">
+                    <i class="fa-solid fa-play-circle"></i>
+                </div>
+            </div>
+        </div>
+
+
+<!-- 2 part About us -->
+        <section class="bg2" id="aboutus">
+            <div class="container">
+                <div class="Aboutus">
+                    <div class="about-text">
+                    <div style="color: white;">
+                        <div class="auh">Voluptatem dignissimos provident</div>
+                        <p style="color: #5e5e60;"><i>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</i></p>
+                        <ul class="about-list">
+                            <li><i class="fa-solid fa-check-double"></i>Ullamco laboris nisi ut aliquip ex ea commodo consequat.</li>
+                            <li><i class="fa-solid fa-check-double"></i>Duis aute irure dolor in reprehenderit in voluptate velit.</li>
+                            <li><i class="fa-solid fa-check-double"></i>Ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate trideta storacalaperda mastiro dolore eu fugiat nulla pariatur.</li>
+                        </ul>
+                        <p style="color: #b7b7ac;">Ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident</p>
+                    </div>
+                    </div>
+                    <div class="about-img">
+                        <img src="images/2.png" height="1300px" width="1300px" class="imgg1 img-fluid">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+<!-- 3 part Why choose -->
+        <section class="bg3">
+            <div class="container">
+                <div class="hrlkp">
+                    <span>WHY US</span>
+                    <span class="hrl"></span>
+                </div>
+                <div class="hrlkn">
+                    Why Choose Our Restaurant
+                </div>
+                <div class="why-us-3">
+                    <div class="why-us-3-d">
+                        <p class="why-us-3-1">01</p>
+                        <p class="why-us-3-2">Lorem Ipsum</p>
+                        <p class="why-us-3-3">Ulamco laboris nisi ut aliquip ex ea commodo consequat. Et consectetur ducimus vero placeat</p>
+                        <div class="main-btn">
+                            <a href="#" style="text-decoration: none;">Rate Us</a>
+                            <i class="fa-solid fa-angle-right"></i>
+                        </div>
+                    </div>
+                    <div class="why-us-3-d">
+                        <p class="why-us-3-1">02</p>
+                        <p class="why-us-3-2">Repellat Nihil</p>
+                        <p class="why-us-3-3">Dolorem est fugiat occaecati voluptate velit esse. Dicta veritatis dolor quod et vel dire leno para dest</p>
+                        <div class="main-btn">
+                            <a href="#" style="text-decoration: none;">Rate Us</a>
+                            <i class="fa-solid fa-angle-right"></i>
+                        </div>
+                    </div>
+                    <div class="why-us-3-d">
+                        <p class="why-us-3-1">03</p>
+                        <p class="why-us-3-2">Ad ad velit qui</p>
+                        <p class="why-us-3-3">Molestiae officiis omnis illo asperiores. Aut doloribus vitae sunt debitis quo vel nam quis</p>
+                        <div class="main-btn">
+                            <a href="#" style="text-decoration: none;">Rate Us</a>
+                            <i class="fa-solid fa-angle-right"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+<!-- 4 part menu -->
+        <section class="bg4" id="menu">
+            <div class="container">
+                <div class="hrlkp">
+                    <span>MENU</span>
+                    <span class="hrl"></span>
+                </div>
+                <div class="hrlkn">
+                    Check Our Tasty Menu
+                </div>
+                <div class="text-center pt-5 mtmv">
+                    <span class="menutop active">All</span>
+                    <span class="menutop">Starter</span>
+                    <span class="menutop">Salads</span>
+                    <span class="menutop mtc">Specially</span>
+                </div>
+                <div class="menulist">
+                    <div class="menuitem d-flex g-2">
+                        <div><img src="../2. Second_Project/images/m-1.jpg" height="80px" width="80px" class="rounded-circle"></div>
+                        <div class="menu-content">
+                            <div class="menu-title">
+                                <span class="menuitemname">Lobster Bisque </span>
+                                <span class="dotted-line"></span>
+                                <span class="text-warning bg-dark">$5.95</span>
+                            </div>
+                            <p class="text-secondary ps-3"><i>Lorem, deren, trataro, filede, nerada</i></p>
+                        </div>
+                    </div>
+                    <div class="menuitem d-flex g-2">
+                        <div><img src="../2. Second_Project/images/m-2.jpg" height="80px" width="80px" class="rounded-circle"></div>
+                        <div class="menu-content">
+                            <div class="menu-title">
+                                <span class="menuitemname">Bread Barrel </span>
+                                <span class="dotted-line"></span>
+                                <span class="text-warning bg-dark">$6.95</span>
+                            </div>
+                            <p class="text-secondary ps-3"><i>Lorem, deren, trataro, filede, nerada</i></p>
+                        </div>
+                    </div>
+                    <div class="menuitem d-flex g-2">
+                        <div><img src="../2. Second_Project/images/m-3.jpg" height="80px" width="80px" class="rounded-circle"></div>
+                        <div class="menu-content">
+                            <div class="menu-title">
+                                <span class="menuitemname">Crab Cake </span>
+                                <span class="dotted-line"></span>
+                                <span class="text-warning bg-dark">$7.95</span>
+                            </div>
+                            <p class="text-secondary ps-3"><i>A delicate crab cake served on a toasted roll with lettuce and tartar sauce</i></p>
+                        </div>
+                    </div>
+                    <div class="menuitem d-flex g-2">
+                        <div><img src="../2. Second_Project/images/m-4.jpg" height="80px" width="80px" class="rounded-circle"></div>
+                        <div class="menu-content">
+                            <div class="menu-title">
+                                <span class="menuitemname">Casar Selecto </span>
+                                <span class="dotted-line"></span>
+                                <span class="text-warning bg-dark">$5.95</span>
+                            </div>
+                            <p class="text-secondary ps-3"><i>Lorem, deren, trataro, filede, nerada</i></p>
+                        </div>
+                    </div>
+                    <div class="menuitem d-flex g-2">
+                        <div><img src="../2. Second_Project/images/m-5.jpg" height="80px" width="80px" class="rounded-circle"></div>
+                        <div class="menu-content">
+                            <div class="menu-title">
+                                <span class="menuitemname">Tuscan Grilled </span>
+                                <span class="dotted-line"></span>
+                                <span class="text-warning bg-dark">$9.95</span>
+                            </div>
+                            <p class="text-secondary ps-3"><i>Grilled chicken with provolone, artichoke hearts, and roasted red pesto</i></p>
+                        </div>
+                    </div>
+                    <div class="menuitem d-flex g-2">
+                        <div><img src="../2. Second_Project/images/m-6.jpg" height="80px" width="80px" class="rounded-circle"></div>
+                        <div class="menu-content">
+                            <div class="menu-title">
+                                <span class="menuitemname">Mozarella Stick </span>
+                                <span class="dotted-line"></span>
+                                <span class="text-warning bg-dark">$4.95</span>
+                            </div>
+                            <p class="text-secondary ps-3"><i>Lorem, deren, trataro, filede, nerada</i></p>
+                        </div>
+                    </div>
+                    <div class="menuitem d-flex g-2">
+                        <div><img src="../2. Second_Project/images/m-7.jpg" height="80px" width="80px" class="rounded-circle"></div>
+                        <div class="menu-content">
+                            <div class="menu-title">
+                                <span class="menuitemname">Greek Salad </span>
+                                <span class="dotted-line"></span>
+                                <span class="text-warning bg-dark">$9.95</span>
+                            </div>
+                            <p class="text-secondary ps-3"><i>Fresh spinach, crisp romaine, tomatoes, and Greek olives</i></p>
+                        </div>
+                    </div>
+                    <div class="menuitem d-flex g-2">
+                        <div><img src="../2. Second_Project/images/m-8.jpg" height="80px" width="80px" class="rounded-circle"></div>
+                        <div class="menu-content">
+                            <div class="menu-title">
+                                <span class="menuitemname">Spinach Salad </span>
+                                <span class="dotted-line"></span>
+                                <span class="text-warning bg-dark">$9.95</span>
+                            </div>
+                            <p class="text-secondary ps-3"><i>Fresh spinach with mushrooms, hard boiled egg, and warm bacon vinaigrette</i></p>
+                        </div>
+                    </div>
+                    <div class="menuitem d-flex g-2">
+                        <div><img src="../2. Second_Project/images/m-9.jpg" height="80px" width="80px" class="rounded-circle"></div>
+                        <div class="menu-content">
+                            <div class="menu-title">
+                                <span class="menuitemname">Lobster Roll </span>
+                                <span class="dotted-line"></span>
+                                <span class="text-warning bg-dark">$12.95</span>
+                            </div>
+                            <p class="text-secondary ps-3"><i>Plump lobster meat, mayo and crisp lettuce on a toasted bulky roll</i></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+<!-- 5 part Specialty -->
+        <section class="bg5" id="specials">
+            <div class="container">
+                <div class="hrlkp">
+                    <span>SPECIALS</span>
+                    <span class="hrl"></span>
+                </div>
+                <div class="hrlkn">
+                    Check Our Specials
+                </div>
+                <div class="mm">
+                    <div class="list-group ll" id="scrollspy">
+                        <a class="list-group-item list-group-item-action llc" href="#first">Modi sit est</a>
+                        <a class="list-group-item list-group-item-action llc" href="#second">Unde praesentium sed</a>
+                        <a class="list-group-item list-group-item-action llc" href="#third">Pariatur explicabo vel</a>
+                        <a class="list-group-item list-group-item-action llc" href="#fourth">Nostrum qui quasi</a>
+                        <a class="list-group-item list-group-item-action llc" href="#fifth">Iusto ut expedita aut</a>
+                    </div>
+    
+                    <div class="ssws" data-bs-spy="scroll" data-bs-target="#scrollspy" data-bs-offset="0" tabindex="0">
+                        <div class="mt" id="first">
+                            <div style="padding: 0px 0px 0px 23px;border-radius: 50%;">
+                                <img src="../2. Second_Project/images/s-1.png" class="imgg2">
+                            </div>
+                            <h3 style="font-family: Georgia, 'Times New Roman', Times, serif;color: white;font-size: 25px;">Architecto ut aperiam autem id</h3>
+                            <div>
+                                <i class=""><p class="text-secondary">Qui laudantium consequatur laborum sit qui ad sapiente dila parde sonata raqer a videna mareta paulona marka</p>
+                                <p class="text-secondary">Et nobis maiores eius. Voluptatibus ut enim blanditiis atque harum sint. Laborum eos     ipsum ipsa odit magni. Incidunt     hic ut molestiae aut qui. Est repellat minima eveniet eius et quis magni nihil.     Consequatur dolorem quaerat quos qui     similique accusamus nostrum rem vero</p></i>
+                            </div>
+                        </div>
+    
+                        <div class="mt" id="second">
+                            <div style="padding: 0px 0px 0px 23px;">
+                                <img src="../2. Second_Project/images/s-2.png" class="imgg2">
+                            </div>
+                            <h3 style="font-family: Georgia, 'Times New Roman', Times, serif;color: white;font-size: 25px;">Et blanditiis nemo veritatis excepturi</h3>
+                            <i><p class="text-secondary">Omnis blanditiis saepe eos autem qui sunt debitis porro quia.</p>    
+                            <p class="text-secondary">Exercitationem nostrum omnis. Ut reiciendis repudiandae minus.Exercitationem nostrum omnis. Ut reiciendis repudiandae minus. Omnis recusandae ut non quam ut quod eius qui. Ipsum     quia odit vero atque qui quibusdam amet. Occaecati sed est sint aut vitae molestiae voluptate vel</p></i>
+                        </div>
+    
+                        <div class="mt" id="third">
+                            <div style="padding: 0px 0px 0px 23px;">
+                                <img src="../2. Second_Project/images/s-3.png" class="imgg2">
+                            </div>
+                            <h3 style="font-family: Georgia, 'Times New Roman', Times, serif;color: white;font-size: 25px;">Impedit facilis occaecati odio neque aperiam sit</h3>
+                            <i><p class="text-secondary">Eos voluptatibus quo. Odio similique illum id quidem non enim fuga. Qui natus non sunt dicta dolor et. In asperiores velit quaerat perferendis aut.</p>    
+                            <p class="text-secondary">Iure officiis odit rerum. Harum sequi eum illum corrupti culpa veritatis quisquam. Neque necessitatibus illo rerum eum ut. Commodi ipsam minima molestiae sed laboriosam a iste odio. Earum odit nesciunt fugiat sit ullam. Soluta et harum voluptatem optio quae</p></i>
+                        </div>
+    
+                        <div class="mt" id="fourth">
+                            <div style="padding: 0px 0px 0px 23px;">
+                                <img src="../2. Second_Project/images/s-4.png" class="imgg2">
+                            </div>
+                            <h3 style="font-family: Georgia, 'Times New Roman', Times, serif;color: white;font-size: 25px;">Fuga dolores inventore laboriosam ut est accusamus laboriosam dolore</h3>
+                            <i><p class="text-secondary">Totam aperiam accusamus. Repellat consequuntur iure voluptas iure porro quis delectus.</p>    
+                            <p class="text-secondary">Eaque consequuntur consequuntur libero expedita in voluptas. Nostrum ipsam necessitatibus aliquam fugiat debitis quis velit. Eum ex maxime error in consequatur corporis atque. Eligendi asperiores sed qui veritatis aperiam quia a laborum inventore</p></i>
+                        </div>
+    
+                        <div class="mt" id="fifth">
+                            <div style="padding: 0px 0px 0px 23px;">
+                                <img src="../2. Second_Project/images/s-5.png" class="imgg2">
+                            </div>
+                            <h3 style="font-family: Georgia, 'Times New Roman', Times, serif;color: white;font-size: 25px;">Est eveniet ipsam sindera pad rone matrelat sando reda</h3>
+                            <i><p class="text-secondary">Omnis blanditiis saepe eos autem qui sunt debitis porro quia.</p>    
+                            <p class="text-secondary">Exercitationem nostrum omnis. Ut reiciendis repudiandae minus. Omnis recusandae ut non quam ut quod eius qui. Ipsum quia odit vero atque qui quibusdam amet. Occaecati sed est sint aut vitae molestiae voluptate vel</p></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+<!-- 6 part Events -->
+        <section class="bg6" id="events">
+            <div class="container">
+                <div class="hrlkp">
+                    <span>EVENTS</span>
+                    <span class="hrl"></span>
+                </div>
+                <div class="hrlkn">
+                    We Arrange Parties
+                </div>
+                <div class="carousel slide" id="party-carousel" data-bs-ride="carousel">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active pt-5" data-bs-interval="5000">
+                            <div class="party-div">
+                                <div class=" imgdiv">
+                                    <img src="../2. Second_Project/images/ep-1.png" class="imgg3">
+                                </div>
+                                <div class="party-content">
+                                    <div class="party-para-heading">Birthday Parties</div>
+                                    <div class="party-para-price">$189</div>
+                                    <div class="party-para-para"><i>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et doloremagna aliqua.</i></div>
+                                    <ul class="party-three-line">
+                                        <li><i class="fa-solid fa-check-double"></i>Ullamco laboris nisi ut aliquip ex ea commodo consequat.</li>
+                                        <li><i class="fa-solid fa-check-double"></i>Duis aute irure dolor in reprehenderit in voluptate velit.</li>
+                                        <li><i class="fa-solid fa-check-double"></i>Ullamco laboris nisi ut aliquip ex ea commodo consequat.</li>
+                                    </ul>
+                                    <div class="party-para-para">Ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor     in   reprehenderit in voluptatevelit esse cillum dolore eu fugiat nulla pariatur</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-item pt-5" data-bs-interval="5000">
+                            <div class="party-div">
+                                <div class="imgdiv">
+                                    <img src="../2. Second_Project/images/ep-2.png" class="imgg3">
+                                </div>
+                                <div class="party-content">
+                                    <div class="party-para-heading">Private Parties</div>
+                                    <div class="party-para-price">$290</div>
+                                    <div class="party-para-para"><i>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod     tempor         incididunt ut labore et doloremagna aliqua.</i></div>
+                                    <ul class="party-three-line">
+                                        <li><i class="fa-solid fa-check-double"></i>Ullamco laboris nisi ut aliquip ex ea commodo consequat.</li>
+                                        <li><i class="fa-solid fa-check-double"></i>Duis aute irure dolor in reprehenderit in voluptate velit.</li>
+                                        <li><i class="fa-solid fa-check-double"></i>Ullamco laboris nisi ut aliquip ex ea commodo consequat.</li>
+                                    </ul>
+                                    <div class="party-para-para">Ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor     in   reprehenderit in voluptatevelit esse cillum dolore eu fugiat nulla pariatur</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-item pt-5" data-bs-interval="5000">
+                            <div class="party-div">
+                                <div class="imgdiv">
+                                    <img src="../2. Second_Project/images/ep-3.png" class="imgg3">
+                                </div>
+                                <div class="party-content">
+                                    <div class="party-para-heading">Private Parties</div>
+                                    <div class="party-para-price">$290</div>
+                                    <div class="party-para-para"><i>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod     tempor         incididunt ut labore et doloremagna aliqua.</i></div>
+                                    <ul class="party-three-line">
+                                        <li><i class="fa-solid fa-check-double"></i>Ullamco laboris nisi ut aliquip ex ea commodo consequat.</li>
+                                        <li><i class="fa-solid fa-check-double"></i>Duis aute irure dolor in reprehenderit in voluptate velit.</li>
+                                        <li><i class="fa-solid fa-check-double"></i>Ullamco laboris nisi ut aliquip ex ea commodo consequat.</li>
+                                    </ul>
+                                    <div class="party-para-para">Ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor     in   reprehenderit in voluptatevelit esse cillum dolore eu fugiat nulla pariatur</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#party-carousel" data-bs-slide-to="0" class="active"></button>
+                        <button type="button" data-bs-target="#party-carousel" data-bs-slide-to="1"></button>
+                        <button type="button" data-bs-target="#party-carousel" data-bs-slide-to="2"></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+<!-- 7 part book a table -->
+        <section class="bg7" id="book-a-table">
+            <div class="container">
+                <div class="hrlkp">
+                    <span>RESERVATIONS</span>
+                    <span class="hrl"></span>
+                </div>
+                <div class="hrlkn pb-5">
+                    Book a Table
+                </div>
+                <form action="#" method="post">
+                    <div class="bat-div">
+                        <input type="text" placeholder="Your Name" name="name" class="batinput" required>
+                        <input type="email" placeholder="Your Email" name="email" class="batinput" required>
+                        <input type="tel" maxlength="10" placeholder="Your Phone" class="batinput" required>
+                        <input type="date" class="batinput" min="2024-01-01" max="2026-12-31" placeholder="dd-mm-yyyy" class="batinput" required>
+                        <input type="time" placeholder="" min="10:00" max="22:00" class="batinput" required>
+                        <input type="number" placeholder="# of people" name="number" class="batinput" required>
+                    </div>
+                    <div class="batdivmessage">
+                        <textarea name="Message" id="Message" placeholder="Message" class="batinputmessage" required></textarea>
+                    </div>
+                    <div class="batdiv text-center">
+                        <button type="submit" class="btn1">Book a Table</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+
+<!-- 8 part about us -->
+        <section class="bg7">
+            <div class="container">
+                <div class="hrlkp">
+                    <span>TESTIMONIALS</span>
+                    <span class="hrl"></span>
+                </div>
+                <div class="hrlkn pb-5">
+                    What they're saying about us
+                </div>
+                <div class="carousel slide" id="review-carousel" data-bs-ride="carousel">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active" data-bs-interval="8000">
+                            <div class="review-div">
+                                <p class="review-p"><i class="fa-solid fa-quote-left" style="font-size: 30px;color: #6f5935;padding-right: 30px;"></i><i>Fugiat enim eram quae cillum dolore dolor amet nulla culpa multos export minim fugiat dolor enim duis veniam ipsum     anim magna sunt elit fore quem dolore dusra na bhai labore illum veniam.Export tempor illum tamen malis malis eram quae     irure esse labore quem cillum quid malis quorum velit fore eram velit sunt aliqua noster fugiat irure amet legam anim     culpa.</i><i class="fa-solid fa-quote-right" style="font-size: 30px;color: #6f5935;padding-left: 30px;"></i></p>
+                                <div class="d-flex text-center pt-3"  style="justify-content: center;">
+                                    <img src="../1. First_Project/Images/7.png" class="imgg4 rounded-circle">
+                                    <div class="ps-3 pt-2">
+                                        <h4 class="review-name">Matt Brandom</h4>
+                                        <h6 class="review-passion">Freelancer</h6>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-item" data-bs-interval="8000">
+                            <div class="review-div">
+                                <p class="review-p"><i class="fa-solid fa-quote-left" style="font-size: 30px;color: #6f5935;padding-right: 30px;"></i><i>Fugiat enim eram quae cillum dolore dolor amet nulla culpa multos export minim fugiat dolor enim duis veniam ipsum     anim magna sunt elit fore quem dolore dusra na bhai labore illum veniam.Export tempor illum tamen malis malis eram quae     irure esse labore quem cillum quid malis quorum velit fore eram velit sunt aliqua noster fugiat irure amet legam anim     culpa.</i><i class="fa-solid fa-quote-right" style="font-size: 30px;color: #6f5935;padding-left: 30px;"></i></p>
+                                <div class="d-flex text-center pt-3"  style="justify-content: center;">
+                                    <img src="../1. First_Project/Images/33.png" class="imgg4 rounded-circle">
+                                    <div class="ps-3 pt-2">
+                                        <h4 class="review-name">Jena Karlis</h4>
+                                        <h6 class="review-passion">Store Owner</h6>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="carousel-item" data-bs-interval="8000">
+                            <div class="review-div">
+                                <p class="review-p"><i class="fa-solid fa-quote-left" style="font-size: 30px;color: #6f5935;padding-right: 30px;"></i><i>Fugiat enim eram quae cillum dolore dolor amet nulla culpa multos export minim fugiat dolor enim duis veniam ipsum     anim magna sunt elit fore quem dolore dusra na bhai labore illum veniam.Export tempor illum tamen malis malis eram quae     irure esse labore quem cillum quid malis quorum velit fore eram velit sunt aliqua noster fugiat irure amet legam anim     culpa.</i><i class="fa-solid fa-quote-right" style="font-size: 30px;color: #6f5935;padding-left: 30px;"></i></p>
+                                <div class="d-flex text-center pt-3"  style="justify-content: center;">
+                                    <img src="../1. First_Project/Images/7.png" class="imgg4 rounded-circle">
+                                    <div class="ps-3 pt-2">
+                                        <h4 class="review-name">saul Goodman</h4>
+                                        <h6 class="review-passion">Ceo Founder</h6>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#review-carousel" data-bs-slide-to="0" class="active"></button>
+                        <button type="button" data-bs-target="#review-carousel" data-bs-slide-to="1"></button>
+                        <button type="button" data-bs-target="#review-carousel" data-bs-slide-to="2"></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+<!-- 9 part contact -->
+        <section class="bg8" id="contact">
+            <div class="container">
+                <div class="hrlkp">
+                    <span>CONTACT</span>
+                    <span class="hrl"></span>
+                </div>
+                <div class="hrlkn pb-5">
+                    Contact Us
+                </div>
+                <div>
+                    <iframe src="https://www.google.com/maps?q=3+Akurli+Cross+Rd+Gokul+Nagar+Kandivali+East+Mumbai&output=embed" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+                <div class="contact">
+                    <div class="do-div">
+                        <div class="pehla-div">
+                            <div class="contact-icon"><i class="fa-solid fa-location"></i>
+                                <div class="fdl">
+                                    <div class="contact-icon-heading">Location</div>
+                                    <div>A108 Adam Street, New York, NY 535022</div>
+                                </div>
+                            </div>
+                            <div class="contact-icon"><i class="fa-solid fa-phone"></i>
+                                <div class="fdl">
+                                    <div class="contact-icon-heading">Open Hours</div>
+                                    <div>Monday-Saturday:</div>
+                                    <div>11:00Am-23:00PM</div>
+                                </div>
+                            </div>
+                            <div class="contact-icon"><i class="fa-solid fa-phone"></i>
+                                <div class="fdl">
+                                    <div class="contact-icon-heading">Call Us</div>
+                                    <div>+91 9833606165</div>
+                                </div>
+                            </div>
+                            <div class="contact-icon"><i class="fa-solid fa-envelope"></i>
+                                <div class="fdl">
+                                    <div class="contact-icon-heading">Email Us</div>
+                                    <div>info@gmail.com</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="dusra-div">
+                            <form action="#" method="post">
+                                <div class="sdi">
+                                    <div><input type="text" name="name" placeholder="Your Name" class="your-name" required></div>
+                                    <div><input type="email" name="email" placeholder="Your Email" class="your-name" required></div>
+                                </div>
+                                <div>
+                                    <input class="subject" type="text" name="subject" placeholder="subject" required>
+                                </div>
+                                <div>
+                                    <textarea class="message" type="text" name="message" placeholder="Message" required></textarea>
+                                </div>
+                                <div class="batdiv text-center">
+                                    <button type="submit" class="btn2">Send Messages</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+<!-- 10 part info -->
+        <section class="bg9" id="info">
+            <div class="container">
+                <div class="hrlkp">
+                    <span>Information</span>
+                    <span class="hrl"></span>
+                </div>
+                <div class="hrlkn">
+                    Information About Us
+                </div>
+                <div class="info-char-div">
+                    <div class="info-first-div">
+                        <h3 class="info-heading">Restaurant King</h3>
+                        <br>
+                        <div class="info-para">A108 Adam Street <br> York, NY 535022</div>
+                        <br>
+                        <div class="info-para">Phone: +91 9833606165 <br> Email: info@example.com</div>
+                        <br>
+                        <div>
+                            <i class="fa-brands fa-x-twitter info-icon"></i>
+                            <i class="fa-brands fa-facebook info-icon"></i>
+                            <i class="fa-brands fa-instagram info-icon"></i>
+                            <i class="fa-brands fa-linkedin info-icon"></i>
+                        </div>
+                    </div>
+                    <div class="info-second-div">
+                        <ul class="info-ul">
+                            <li><h5 class="info-heading">Useful Links</h5></li>
+                            <li><a href="#home">Home</li></a>
+                            <li><a href="#aboutus">About us</li></a>
+                            <li><a href="#">Services</li></a>
+                            <li><a href="#">Terms of services</li></a>
+                            <li><a href="#">Privacy policy</li></a>
+                        </ul>
+                    </div>
+                    <div class="info-third-div">
+                        <ul class="info-ul">
+                            <li><h5 class="info-heading">Our Services</h5></li>
+                            <li><a href="#">Web Design</a></li>
+                            <li><a href="#">Web Development</a></li>
+                            <li><a href="#">Product Management</a></li>
+                            <li><a href="#">Marketing</a></li>
+                            <li><a href="#">Graphic Design</a></li>
+                        </ul>
+                    </div>
+                    <div class="info-fourth-div">
+                        <h5 class="info-heading">Our Newsletter</h5>
+                        <br>
+                        <div class="info-para">Subscribe to our newsletter and receive the latest news about our products and services!</div>
+                        <br>
+                        <div>
+                            <input type="email" name="email" class="subscribe-input" placeholder="">
+                            <a href=""><button class="subscribe-button">Subscribe</button></a>
+                        </div>
+                    </div>
+                </div>
+                <div id="info-madeby">
+                    <p id="info-madeby-para">© Copyright <span style="font-weight: 600;">Resturant King</span> All Rights Reserved <br> Designed by <span style="color: #c9a45c;">W.K.</span> Distributed by <span style="color: #c9a45c;">All In One Solution.</span></p>
+                </div>
+            </div>
+        </section>
+    </body>
+</html>
+
+
+<!-- ye us website ka link hai jisko mai bna rha hu >>>>>>>>>>>> https://themewagon.github.io/restaurantly -->
